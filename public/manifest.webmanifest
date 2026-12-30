@@ -1,0 +1,15 @@
+{
+  "name": "Fall Line",
+  "short_name": "Fall Line",
+  "description": "An alpine snowboarding simulator by Ascetic Lab.",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#20354b",
+  "theme_color": "#102231",
+  "icons": [
+    {"src": "./icon-192x192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "./icon-512x512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
