@@ -1,6 +1,6 @@
-# Snowboard
+# Fall Line
 
-Snowboard is a browser-based snowboarding simulator. Choose a trail with **1–4** and press **W** to start your run.
+Fall Line is a browser-based snowboarding simulator. Choose a trail with **1–4** and press **W** to start your run.
 
 1. **Basin** — an open slope for wide, sweeping turns.
 2. **Wind Ridge** — a ridgeline with six natural jumps.
@@ -23,3 +23,5 @@ Your speed depends on the slope and your stance. The rider shifts weight from ed
 You can also use the arrow keys instead of WASD. The display shows your speed, edge angle, turn radius and distance to the finish.
 
 Press **V** to change the weather or **L** to change the time of day. Press **B** for a side-by-side view of the same scene with and without global illumination.
+
+https://snowboard-game-astra.vercel.app/
