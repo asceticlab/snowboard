@@ -1,6 +1,6 @@
 // Replaced at build time. Each installation owns only its own scope's files.
 const prefix='fall-line:'+self.registration.scope+':'
-const cacheName=prefix+'792f94f740d008e5'
+const cacheName=prefix+'7a50da7c2067cceb'
 const files=["index.html","manifest.webmanifest","apple-touch-icon.png","favicon-16x16.png","favicon-32x32.png","favicon-48x48.png","favicon-96x96.png","favicon.ico","icon-192x192.png","icon-512x512.png"]
 const urls=new Set(files.map(file=>new URL(file,self.registration.scope).href))
 const index=new URL('index.html',self.registration.scope).href
